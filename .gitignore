@@ -1,0 +1,78 @@
+*.code-workspace
+.codex
+.cursor
+.vscode
+.cursor
+.idea
+.root
+.DS_Store
+.cache
+.clangd
+.cursor
+
+AGENTS.md
+
+# Superpowers scratch (plans/specs), not part of the repo
+docs/superpowers/
+
+# Prerequisites
+*.d
+
+# Compiled Object files
+*.slo
+*.lo
+*.o
+*.obj
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Compiled Dynamic libraries
+*.so
+*.dylib
+*.dll
+
+# Fortran module files
+*.mod
+*.smod
+
+# Compiled Static libraries
+*.lai
+*.la
+*.a
+*.lib
+
+# Executables
+*.exe
+*.out
+*.app
+
+aws
+abseil-cpp
+
+# Swap files
+*.swp
+*.swo
+
+logs/
+data/
+build/
+cmake-build*
+
+bin
+bld
+bin
+cmake/
+tests/tmp
+*.cnf
+
+*.pb.*
+
+compile_commands*
+
+*.log
+
+eloq_data
+eloq_log_service
+install
